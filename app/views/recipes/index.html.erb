@@ -12,9 +12,7 @@
                   placeholder: "eg. eggs, milk, flour",
                   class: "form-control",
                   autofocus: true %>
-              <button class="btn btn-light" type="submit">
-                <i class="bi bi-search"></i> Search
-              </button>
+              <button class="btn btn-light" type="submit">Search</button>
             </div>
           <% end %>
         </div>
@@ -51,7 +49,6 @@
     </div>
   <% elsif params[:query].present? %>
     <div class="text-center py-5">
-      <i class="bi bi-cloud-drizzle display-1 text-muted"></i>
       <p class="lead text-muted">No results found for: "<%= params[:query] %>"</p>
     </div>
   <% end %>
