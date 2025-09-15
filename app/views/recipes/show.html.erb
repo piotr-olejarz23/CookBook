@@ -1,0 +1,61 @@
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+
+      <div class="mb-4">
+        <%= link_to request.referer, class: "btn btn-outline-secondary" do %>
+          <i class="bi bi-arrow-left"></i> Go Back
+        <% end %>
+      </div>
+
+      <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white d-flex justify-content-between">
+          <span>
+            <i class="bi bi-tag-fill"></i>
+            <strong>Category:</strong> <%= @recipe.category || "Empty" %>
+          </span>
+          <span>
+            <strong>Cuisine:</strong> <%= @recipe.cuisine.present? ? @recipe.cuisine : "Empty" %>
+          </span>
+        </div>
+
+        <%= image_tag @recipe.image, class: "card-img-top", style: "max-height: 450px; object-fit: cover;", alt: @recipe.title, onerror: "this.src='https://placehold.co/1200x450/f0f2f5/ccc?text=Image+not+available';" %>
+
+        <div class="card-body p-4">
+          <h1 class="card-title text-center display-5 my-3"><%= @recipe.title %></h1>
+
+          <div class="d-flex justify-content-around text-center my-4 p-3 bg-light rounded">
+            <div>
+              <i class="bi bi-stopwatch h4 text-primary"></i>
+              <p class="mb-0">Preparation time</p>
+              <p class="fw-bold mb-0"><%= @recipe.prep_time || '?' %> min</p>
+            </div>
+            <div>
+              <i class="bi bi-fire h4 text-danger"></i>
+              <p class="mb-0">Cooking time</p>
+              <p class="fw-bold mb-0"><%= @recipe.cook_time || '?' %> min</p>
+            </div>
+          </div>
+
+          <h3 class="mt-5">Ingredients:</h3>
+          <ul class="list-group list-group-flush mb-4">
+            <% @recipe.ingredients.each do |ingredient| %>
+              <li class="list-group-item"><%= ingredient %></li>
+            <% end %>
+          </ul>
+        </div>
+
+        <div class="card-footer text-muted d-flex justify-content-between align-items-center">
+          <span>
+            <i class="bi bi-person-circle"></i>
+            <strong>Author:</strong> <%= @recipe.author || "Empty" %>
+          </span>
+          <span class="badge bg-warning fs-6">
+            <p class="mb-0">Rating:</p>
+            <%= @recipe.ratings ? '%.2f' % @recipe.ratings : '?' %>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
