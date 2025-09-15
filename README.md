@@ -53,10 +53,13 @@ http://localhost:3000.
 Usage
 Open your web browser and navigate to http://localhost:3000.
 
-In the search bar, type one or more ingredients separated by spaces (e.g., "cheese pepper chicken").
+In the search bar, type one or more ingredients.
 
 Click the "Search" button.
 
 The application will display a gallery of recipes that contain all the ingredients you specified.
 
 Click on any recipe card to view its detailed page, which includes the full ingredient list, preparation times, and other information.
+
+<img width="923" height="790" alt="image" src="https://github.com/user-attachments/assets/1b5876cd-5cf0-47cb-bc19-dbab78d9ec29" />
+
