@@ -1,36 +1,36 @@
 <div class="container my-5">
-  <div class="row justify-content-center">
-    <div class="col-lg-8">
-
-      <div class="text-center mb-5">
-        <h1 class="display-5 fw-bold">Cookbook</h1>
-        <p class="lead text-muted">What ingredients do you have?</p>
-      </div>
-
-      <%= form_with(url: recipes_path, method: :get, class: "mb-5") do |form| %>
-        <div class="input-group input-group-lg">
-          <%= form.text_field :query,
-              value: params[:query],
-              placeholder: "eg. eggs, milk, flour",
-              class: "form-control",
-              autofocus: true %>
-          <button class="btn btn-info text-white" type="submit">Search</button>
+  <div class="p-5 mb-5 bg-primary bg-gradient text-white rounded-3 shadow">
+    <div class="container-fluid text-center">
+      <h1 class="display-4 fw-bold">Cookbook</h1>
+      <p class="lead col-lg-8 mx-auto">What ingredients do you have?</p>
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-8">
+          <%= form_with(url: recipes_path, method: :get) do |form| %>
+            <div class="input-group input-group-lg">
+              <%= form.text_field :query,
+                  value: params[:query],
+                  placeholder: "eg. eggs, milk, flour",
+                  class: "form-control",
+                  autofocus: true %>
+              <button class="btn btn-light" type="submit">
+                <i class="bi bi-search"></i> Search
+              </button>
+            </div>
+          <% end %>
         </div>
-      <% end %>
+      </div>
     </div>
   </div>
-
   <% if @recipes.present? %>
     <div class="text-center mb-4">
-      <h5 class="text-muted">Results founded: <%= @pagy.count %></h5>
+      <h5 class="text-muted">Results found: <%= @pagy.count %></h5>
       <hr>
     </div>
-
     <div class="row justify-content-center">
       <div class="col-lg-8">
         <% @recipes.each do |recipe| %>
           <div class="mb-4">
-            <%= link_to recipe_path(recipe), class: "text-decoration-none" do %>
+            <%= link_to recipe_path(recipe, query: params[:query], page: @pagy.page), class: "text-decoration-none" do %>
               <div class="card shadow-sm text-center">
                 <%= image_tag recipe.image,
                     class: "card-img-top",
@@ -46,11 +46,9 @@
         <% end %>
       </div>
     </div>
-
     <div class="d-flex justify-content-center mt-5">
       <%== pagy_bootstrap_nav(@pagy) if @pagy.pages > 1 %>
     </div>
-
   <% elsif params[:query].present? %>
     <div class="text-center py-5">
       <i class="bi bi-cloud-drizzle display-1 text-muted"></i>
