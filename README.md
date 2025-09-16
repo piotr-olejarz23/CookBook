@@ -1,7 +1,8 @@
 # Cookbook
 Cookbook is a simple web application built with Ruby on Rails that helps users find recipes they can prepare with the ingredients they have at home. The application uses full-text search for efficient and accurate ingredient matching.
 
-<img width="1153" height="861" alt="image" src="https://github.com/user-attachments/assets/fdcd80c5-14db-435e-aaeb-915eb7c8640a" />
+<img width="1213" height="875" alt="image" src="https://github.com/user-attachments/assets/08823256-0fc0-4231-a086-a5924480e501" />
+
 
 
 
@@ -61,7 +62,8 @@ The application will display a gallery of recipes that contain all the ingredien
 
 Click on any recipe card to view its detailed page, which includes the full ingredient list, preparation times, and other information.
 
-<img width="923" height="790" alt="image" src="https://github.com/user-attachments/assets/1b5876cd-5cf0-47cb-bc19-dbab78d9ec29" />
+<img width="733" height="886" alt="image" src="https://github.com/user-attachments/assets/f81e6673-e609-4c0a-8ee1-5f1bff3bbca8" />
+
 
 ## User stories
 - User Story 1: Finding Recipes by Ingredients =>
