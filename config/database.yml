@@ -83,6 +83,5 @@ production: &production
   url: <%= ENV["DATABASE_URL"] %>
 
   primary: *production
-  cache: *production
   queue: *production
   cable: *production
