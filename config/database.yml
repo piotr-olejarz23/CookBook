@@ -82,4 +82,7 @@ production:
   primary: &primary_production
     <<: *default
     database: cookbook_production
-    url: <%= ENV["DATABASE_URL"] %>
+    username: cookbook
+    password: <%= ENV["COOKBOOK_DATABASE_PASSWORD"] %>
+  cable:
+    <<: *production
