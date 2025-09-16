@@ -1,5 +1,5 @@
 describe RecipesController, type: :controller do
-  let(:recipe) { Recipe.create!(title: "Cheese Pizza", ingredients: ["cheese", "dough", "tomato"]) }
+  let(:recipe) { Recipe.create!(title: "Cheese Pizza", ingredients: [ "cheese", "dough", "tomato" ]) }
 
   describe '#index' do
     it 'returns a successful response' do
@@ -15,7 +15,7 @@ describe RecipesController, type: :controller do
     end
 
     it 'returns an error when ID does not exist' do
-      expect { get :show, params: { id: 999999 }}.not_to raise_error(ActiveRecord::RecordNotFound)
+      expect { get :show, params: { id: 999999 } }.not_to raise_error(ActiveRecord::RecordNotFound)
       expect(response).to have_http_status(:not_found)
     end
   end

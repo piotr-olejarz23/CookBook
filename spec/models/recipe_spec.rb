@@ -1,6 +1,6 @@
 describe Recipe do
   context "validations" do
-    subject { Recipe.new(title: "Delicious Pizza", ingredients: ["cheese", "dough"]) }
+    subject { Recipe.new(title: "Delicious Pizza", ingredients: [ "cheese", "dough" ]) }
 
     it "is valid with valid attributes" do
       expect(subject).to be_valid
@@ -18,9 +18,9 @@ describe Recipe do
   end
 
   context ".search_by_ingredients" do
-    let(:cheese_pizza) { Recipe.create!(title: "Cheese Pizza", ingredients: ["cheese", "dough", "tomato"]) }
-    let(:pepper_pizza) { Recipe.create!(title: "Pepperoni Pizza", ingredients: ["pepperoni", "cheese", "dough"]) }
-    let(:chicken_soup) { Recipe.create!(title: "Chicken Soup", ingredients: ["chicken", "noodles", "water"]) }
+    let(:cheese_pizza) { Recipe.create!(title: "Cheese Pizza", ingredients: [ "cheese", "dough", "tomato" ]) }
+    let(:pepper_pizza) { Recipe.create!(title: "Pepperoni Pizza", ingredients: [ "pepperoni", "cheese", "dough" ]) }
+    let(:chicken_soup) { Recipe.create!(title: "Chicken Soup", ingredients: [ "chicken", "noodles", "water" ]) }
 
     it "returns recipes containing a single matching ingredient" do
       results = Recipe.search_by_ingredients("cheese")
