@@ -1,5 +1,5 @@
 describe RecipesController, type: :controller do
-  let(:recipe) { Recipe.create!(title: "Cheese Pizza", ingredients: [ "cheese", "dough", "tomato" ]) }
+  let(:recipe) { Recipe.create(title: "Cheese Pizza", ingredients: [ "cheese", "dough", "tomato" ]) }
 
   describe '#index' do
     it 'returns a successful response' do

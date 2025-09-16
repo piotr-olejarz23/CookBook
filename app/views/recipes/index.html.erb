@@ -2,16 +2,12 @@
   <div class="p-5 mb-5 text-white shadow-lg rounded-3 d-flex flex-column justify-content-center align-items-center text-center"
        style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('<%= image_path('background.jpeg') %>'); background-size: cover; background-position: center; min-height: 400px; border-radius: 100px;">
     <h1 class="display-3 fw-bold mb-3">Cookbook</h1>
-    <p class="lead mb-4">Find recipes with the ingredients you already have</p>
-
+    <p class="lead mb-4">Find recipes with the ingredients you already have!</p>
     <div class="row justify-content-center w-100">
       <div class="col-lg-8">
         <%= form_with(url: recipes_path, method: :get, local: true) do |form| %>
           <div class="input-group input-group-lg">
-            <%= form.text_field :query,
-                value: params[:query],
-                placeholder: "e.g. eggs, milk, flour",
-                class: "form-control" %>
+            <%= form.text_field :query, value: params[:query], placeholder: "e.g. eggs, milk, flour", class: "form-control" %>
             <button class="btn btn-success" type="submit">
               <i class="bi bi-search me-1"></i> Search
             </button>
@@ -25,13 +21,11 @@
       <h5 class="text-muted">Results found: <%= @pagy.count %></h5>
       <hr class="w-25 mx-auto">
     </div>
-
     <div class="row justify-content-center">
       <div class="col-lg-8">
         <%= render @recipes %>
       </div>
     </div>
-
     <div class="d-flex justify-content-center mt-5">
       <%== pagy_bootstrap_nav(@pagy) if @pagy.pages > 1 %>
     </div>

@@ -8,12 +8,16 @@ class RecipesController < ApplicationController
   end
 
   def show
-    @recipe = Recipe.find(params[:id])
+    @recipe = Recipe.find(id)
   end
 
   private
 
   def query
     params[:query]
+  end
+
+  def id
+    params[:id]
   end
 end
