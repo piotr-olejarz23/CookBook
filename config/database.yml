@@ -85,4 +85,4 @@ production:
     username: cookbook
     password: <%= ENV["COOKBOOK_DATABASE_PASSWORD"] %>
   cable:
-    <<: *production
+    <<: *default
