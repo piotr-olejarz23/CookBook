@@ -13,7 +13,5 @@ class CreateRecipes < ActiveRecord::Migration[8.0]
 
       t.timestamps
     end
-
-     add_index :recipes, :ingredients, using: :gin
   end
 end
