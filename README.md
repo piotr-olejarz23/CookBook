@@ -66,17 +66,13 @@ Click on any recipe card to view its detailed page, which includes the full ingr
 
 
 ## User stories
-- User Story 1: Finding Recipes by Ingredients =>
+- User Story 1:
 As a home cook with a few ingredients on hand,
 I want to enter those ingredients into a search bar,
 so that I can quickly find recipes I can make right now.
 
-- User Story 2: Evaluating Search Results =>
-As a user deciding on a meal,
-I want to see a simple visual gallery of the results, showing just a picture and title,
-so that I can easily scan my options and pick one that looks good.
+- User Story 2: 
+As a user living fast life I want to find something that will looks good and be prepared fast.
 
-- User Story 3: Viewing Recipe Details =>
-As a user who has chosen a recipe,
-I want to click on it to see a detailed view with the full ingredient list and cooking times,
-so that I can get all the information needed to prepare the dish.
+- User Story 3: 
+As a user who is eco friendly I don't want to waste my ingredients that I've already bought. 
