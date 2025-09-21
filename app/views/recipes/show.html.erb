@@ -21,7 +21,7 @@
               <ul class="list-group list-group-flush">
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Category
-                  <span><%= @recipe.category || "N/A" %></span>
+                  <span><%= @recipe.category.present? ? @recipe.category : "N/A" %></span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Cuisine
@@ -29,15 +29,15 @@
                 </li>
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Preparation Time
-                  <span><%= @recipe.prep_time || '?' %> min</span>
+                  <span><%= @recipe.prep_time.present? ? @recipe.prep_time : '?' %> min</span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Cooking Time
-                  <span><%= @recipe.cook_time || '?' %> min</span>
+                  <span><%= @recipe.cook_time.present? ? @recipe.cook_time : '?' %> min</span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Author
-                  <span><%= @recipe.author || "Unknown" %></span>
+                  <span><%= @recipe.author.present? ? @recipe.author : "Unknown" %></span>
                 </li>
                 <li class="list-group-item d-flex justify-content-between align-items-center px-0">
                   Rating

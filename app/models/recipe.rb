@@ -8,7 +8,7 @@ class Recipe < ApplicationRecord
     against: :ingredients,
     using: {
       tsearch: {
-        any_word: false,
+        any_word: true,
         prefix: true,
         dictionary: "english"
       }
